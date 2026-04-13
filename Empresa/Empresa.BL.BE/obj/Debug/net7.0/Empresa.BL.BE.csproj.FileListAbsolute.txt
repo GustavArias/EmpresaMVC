@@ -1,0 +1,23 @@
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\bin\Debug\net7.0\Empresa.BL.BE.deps.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\bin\Debug\net7.0\Empresa.BL.BE.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\bin\Debug\net7.0\Empresa.BL.BE.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.csproj.AssemblyReference.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.AssemblyInfoInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.AssemblyInfo.cs
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.csproj.CoreCompileInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\refint\Empresa.BL.BE.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BE\obj\Debug\net7.0\ref\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\bin\Debug\net7.0\Empresa.BL.BE.deps.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\bin\Debug\net7.0\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\bin\Debug\net7.0\Empresa.BL.BE.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.GeneratedMSBuildEditorConfig.editorconfig
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.AssemblyInfoInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.AssemblyInfo.cs
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.csproj.CoreCompileInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\refint\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\Empresa.BL.BE.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BE\obj\Debug\net7.0\ref\Empresa.BL.BE.dll

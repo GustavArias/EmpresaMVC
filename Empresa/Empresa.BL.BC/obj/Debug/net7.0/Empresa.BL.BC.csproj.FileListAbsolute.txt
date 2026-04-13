@@ -1,0 +1,34 @@
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BC.deps.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BE.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.DL.DALC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.DL.DALC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BE.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.csproj.AssemblyReference.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.AssemblyInfoInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.AssemblyInfo.cs
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.csproj.CoreCompileInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.csproj.CopyComplete
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\refint\Empresa.BL.BC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.BL.BC\obj\Debug\net7.0\ref\Empresa.BL.BC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BC.deps.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.DL.DALC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.DL.DALC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\bin\Debug\net7.0\Empresa.BL.BE.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.csproj.AssemblyReference.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.GeneratedMSBuildEditorConfig.editorconfig
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.AssemblyInfoInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.AssemblyInfo.cs
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.csproj.CoreCompileInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa..87DD9B4B.Up2Date
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\refint\Empresa.BL.BC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\Empresa.BL.BC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.BL.BC\obj\Debug\net7.0\ref\Empresa.BL.BC.dll

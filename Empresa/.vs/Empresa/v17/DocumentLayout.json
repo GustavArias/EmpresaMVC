@@ -1,0 +1,333 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.dl.dalc\\empleadodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|solutionrelative:empresa.dl.dalc\\empleadodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A269C54-4179-49FD-B44B-924F8046E645}|Empresa.BL.BC\\Empresa.BL.BC.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.bl.bc\\empleadobc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A269C54-4179-49FD-B44B-924F8046E645}|Empresa.BL.BC\\Empresa.BL.BC.csproj|solutionrelative:empresa.bl.bc\\empleadobc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C45D168-E5AA-4AF9-866E-50F68E8D003F}|Empresa.BL.BE\\Empresa.BL.BE.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.bl.be\\empleadobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C45D168-E5AA-4AF9-866E-50F68E8D003F}|Empresa.BL.BE\\Empresa.BL.BE.csproj|solutionrelative:empresa.bl.be\\empleadobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\views\\empleado\\lista.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\views\\empleado\\lista.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\views\\empleado\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\views\\empleado\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.dl.dalc\\fotodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|solutionrelative:empresa.dl.dalc\\fotodalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\controllers\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\controllers\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.dl.dalc\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|solutionrelative:empresa.dl.dalc\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.dl.dalc\\roldalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D761CC7-5019-4F28-9337-63F16A6518D0}|Empresa.DL.DALC\\Empresa.DL.DALC.csproj|solutionrelative:empresa.dl.dalc\\roldalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\models\\fotomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\models\\fotomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A269C54-4179-49FD-B44B-924F8046E645}|Empresa.BL.BC\\Empresa.BL.BC.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.bl.bc\\fotobc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A269C54-4179-49FD-B44B-924F8046E645}|Empresa.BL.BC\\Empresa.BL.BC.csproj|solutionrelative:empresa.bl.bc\\fotobc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\models\\empleadomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\models\\empleadomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C45D168-E5AA-4AF9-866E-50F68E8D003F}|Empresa.BL.BE\\Empresa.BL.BE.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.bl.be\\fotobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C45D168-E5AA-4AF9-866E-50F68E8D003F}|Empresa.BL.BE\\Empresa.BL.BE.csproj|solutionrelative:empresa.bl.be\\fotobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\models\\rolmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\models\\rolmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\views\\empresa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\views\\empresa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.pl.webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DF28A466-0A0C-44C4-B911-DE33902BD9DF}|Empresa.PL.WebApp\\Empresa.PL.WebApp.csproj|solutionrelative:empresa.pl.webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C45D168-E5AA-4AF9-866E-50F68E8D003F}|Empresa.BL.BE\\Empresa.BL.BE.csproj|e:\\cibertec\\ciclo 06\\desarrollo de servicios web i\\proyectos de clase\\empresav4\\empresa\\empresa.bl.be\\rolbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C45D168-E5AA-4AF9-866E-50F68E8D003F}|Empresa.BL.BE\\Empresa.BL.BE.csproj|solutionrelative:empresa.bl.be\\rolbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpleadoBC.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BC\\EmpleadoBC.cs",
+              "RelativeDocumentMoniker": "Empresa.BL.BC\\EmpleadoBC.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BC\\EmpleadoBC.cs",
+              "RelativeToolTip": "Empresa.BL.BC\\EmpleadoBC.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAkwHUAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lista.cshtml",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Views\\Empleado\\Lista.cshtml",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Views\\Empleado\\Lista.cshtml",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Views\\Empleado\\Lista.cshtml",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Views\\Empleado\\Lista.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAFQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T20:26:12.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmpleadoModel.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Models\\EmpleadoModel.cs",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Models\\EmpleadoModel.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Models\\EmpleadoModel.cs",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Models\\EmpleadoModel.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAvwBMAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpleadoBE.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BE\\EmpleadoBE.cs",
+              "RelativeDocumentMoniker": "Empresa.BL.BE\\EmpleadoBE.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BE\\EmpleadoBE.cs",
+              "RelativeToolTip": "Empresa.BL.BE\\EmpleadoBE.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAzwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpleadoDALC.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\EmpleadoDALC.cs",
+              "RelativeDocumentMoniker": "Empresa.DL.DALC\\EmpleadoDALC.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\EmpleadoDALC.cs",
+              "RelativeToolTip": "Empresa.DL.DALC\\EmpleadoDALC.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHsAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Registro.cshtml",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Views\\Empleado\\Registro.cshtml",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Views\\Empleado\\Registro.cshtml",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Views\\Empleado\\Registro.cshtml",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Views\\Empleado\\Registro.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T20:26:12.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FotoModel.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Models\\FotoModel.cs",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Models\\FotoModel.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Models\\FotoModel.cs",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Models\\FotoModel.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwA8AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FotoDALC.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\FotoDALC.cs",
+              "RelativeDocumentMoniker": "Empresa.DL.DALC\\FotoDALC.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\FotoDALC.cs",
+              "RelativeToolTip": "Empresa.DL.DALC\\FotoDALC.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAACUAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpresaController.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Controllers\\EmpresaController.cs",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Controllers\\EmpresaController.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Controllers\\EmpresaController.cs",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Controllers\\EmpresaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\Conexion.cs",
+              "RelativeDocumentMoniker": "Empresa.DL.DALC\\Conexion.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\Conexion.cs",
+              "RelativeToolTip": "Empresa.DL.DALC\\Conexion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RolDALC.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\RolDALC.cs",
+              "RelativeDocumentMoniker": "Empresa.DL.DALC\\RolDALC.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.DL.DALC\\RolDALC.cs",
+              "RelativeToolTip": "Empresa.DL.DALC\\RolDALC.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAqwD0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FotoBE.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BE\\FotoBE.cs",
+              "RelativeDocumentMoniker": "Empresa.BL.BE\\FotoBE.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BE\\FotoBE.cs",
+              "RelativeToolTip": "Empresa.BL.BE\\FotoBE.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FotoBC.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BC\\FotoBC.cs",
+              "RelativeDocumentMoniker": "Empresa.BL.BC\\FotoBC.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BC\\FotoBC.cs",
+              "RelativeToolTip": "Empresa.BL.BC\\FotoBC.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABMAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Program.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Program.cs",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Views\\Empresa\\Index.cshtml",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Views\\Empresa\\Index.cshtml",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Views\\Empresa\\Index.cshtml",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Views\\Empresa\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T20:26:12.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RolModel.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Models\\RolModel.cs",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\Models\\RolModel.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\Models\\RolModel.cs",
+              "RelativeToolTip": "Empresa.PL.WebApp\\Models\\RolModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "Empresa.PL.WebApp\\appsettings.json",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\appsettings.json",
+              "RelativeToolTip": "Empresa.PL.WebApp\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T20:26:12.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RolBE.cs",
+              "DocumentMoniker": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BE\\RolBE.cs",
+              "RelativeDocumentMoniker": "Empresa.BL.BE\\RolBE.cs",
+              "ToolTip": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.BL.BE\\RolBE.cs",
+              "RelativeToolTip": "Empresa.BL.BE\\RolBE.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:26:12.523Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

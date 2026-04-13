@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\wwwroot\\imagenes\\12345678.png",
+      "PackagePath": "staticwebassets\\imagenes\\12345678.png"
+    },
+    {
+      "Id": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\wwwroot\\imagenes\\76791561.png",
+      "PackagePath": "staticwebassets\\imagenes\\76791561.png"
+    },
+    {
+      "Id": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\wwwroot\\imagenes\\98752410.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\98752410.jpg"
+    },
+    {
+      "Id": "E:\\Cibertec\\Ciclo 06\\Desarrollo de Servicios Web I\\Proyectos de clase\\EmpresaV4\\Empresa\\Empresa.PL.WebApp\\wwwroot\\imagenes\\98765432.png",
+      "PackagePath": "staticwebassets\\imagenes\\98765432.png"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.Empresa.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.build.Empresa.PL.WebApp.props",
+      "PackagePath": "build\\Empresa.PL.WebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.Empresa.PL.WebApp.props",
+      "PackagePath": "buildMultiTargeting\\Empresa.PL.WebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildTransitive.Empresa.PL.WebApp.props",
+      "PackagePath": "buildTransitive\\Empresa.PL.WebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

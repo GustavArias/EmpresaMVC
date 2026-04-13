@@ -1,0 +1,30 @@
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.DL.DALC.deps.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.DL.DALC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.DL.DALC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.BL.BE.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.BL.BE.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.csproj.AssemblyReference.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.AssemblyInfoInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.AssemblyInfo.cs
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.csproj.CoreCompileInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.csproj.CopyComplete
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\refint\Empresa.DL.DALC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\ref\Empresa.DL.DALC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.DL.DALC.deps.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.DL.DALC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.DL.DALC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\bin\Debug\net7.0\Empresa.BL.BE.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.csproj.AssemblyReference.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.GeneratedMSBuildEditorConfig.editorconfig
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.AssemblyInfoInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.AssemblyInfo.cs
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.csproj.CoreCompileInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa..03DEA216.Up2Date
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\refint\Empresa.DL.DALC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\Empresa.DL.DALC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.DL.DALC\obj\Debug\net7.0\ref\Empresa.DL.DALC.dll

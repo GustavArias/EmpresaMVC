@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Empresa.BL.BE/1.0.0": {
+        "runtime": {
+          "Empresa.BL.BE.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Empresa.BL.BE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

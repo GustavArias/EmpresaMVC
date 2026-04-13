@@ -1,0 +1,254 @@
+-- =========================================
+-- 1. CREAR BASE DE DATOS
+-- =========================================
+CREATE DATABASE EmpresaBD;
+GO
+
+USE EmpresaBD;
+GO
+
+-- =========================================
+-- 2. CREAR TABLAS
+-- =========================================
+
+CREATE TABLE Rol (
+	RolID INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
+	Nombre VARCHAR(100),
+	Descripcion VARCHAR(MAX)
+);
+GO
+
+CREATE TABLE Empleado (
+	EmpleadoID INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
+	Nombres VARCHAR(MAX),
+	Apellidos VARCHAR(MAX),
+	DNI VARCHAR(8),
+	FechaNac DATETIME,
+	Sueldo DECIMAL(8,2),
+	Correo VARCHAR(100),
+	RolID INT NOT NULL,
+	CONSTRAINT FK_Empleado_Rol FOREIGN KEY(RolID) REFERENCES Rol(RolID)
+);
+GO
+
+CREATE TABLE Foto (
+	FotoID INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
+	FotoURL VARCHAR(MAX),
+	EmpleadoID INT NOT NULL,
+	CONSTRAINT FK_Foto_Empleado FOREIGN KEY(EmpleadoID) REFERENCES Empleado(EmpleadoID)
+);
+GO
+
+-- =========================================
+-- 3. INSERTAR DATOS INICIALES
+-- =========================================
+
+INSERT INTO Rol VALUES 
+('Programador', 'Encargado de desarrollar software'),
+('Contador', 'Encargado de la contabilidad de la empresa');
+
+INSERT INTO Empleado VALUES 
+('Hugo', 'Terrones Rojas', '12345678', '2000-10-10', 2800, 'hterrones@empresa.com', 1),
+('Martha', 'Salcedo Paz', '01234567', '1998-09-09', 3900, 'msalcedo@empresa.com', 2);
+GO
+
+-- =========================================
+-- 4. CONSULTA DE PRUEBA
+-- =========================================
+
+SELECT 
+	E.Nombres, 
+	E.Apellidos, 
+	E.DNI, 
+	E.FechaNac, 
+	E.Sueldo, 
+	E.Correo,
+	R.Nombre AS Rol
+FROM Empleado E
+INNER JOIN Rol R ON R.RolID = E.RolID;
+GO
+
+-- =========================================
+-- 5. PROCEDIMIENTOS DE ROL
+-- =========================================
+
+CREATE PROC spRolListar
+AS
+BEGIN
+	SET NOCOUNT ON;
+	SELECT * FROM Rol;
+END;
+GO
+
+CREATE PROC spRolInsertar
+ @Nombre VARCHAR(100),
+ @Descripcion VARCHAR(MAX),
+ @RolID INT OUTPUT
+AS
+BEGIN
+	SET NOCOUNT ON;
+	INSERT INTO Rol VALUES(@Nombre, @Descripcion);
+	SET @RolID = SCOPE_IDENTITY();
+END;
+GO
+
+CREATE PROC spRolActualizar
+	@RolID INT,
+	@Nombre VARCHAR(100),
+	@Descripcion VARCHAR(MAX),
+	@Respuesta BIT OUTPUT
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	IF EXISTS (SELECT 1 FROM Rol WHERE RolID=@RolID)
+	BEGIN
+		UPDATE Rol SET
+			Nombre=@Nombre,
+			Descripcion=@Descripcion
+		WHERE RolID=@RolID;
+
+		SET @Respuesta = 1;
+	END
+	ELSE
+	BEGIN
+		SET @Respuesta = 0;
+	END
+END;
+GO
+
+-- =========================================
+-- 6. PROCEDIMIENTOS DE FOTO
+-- =========================================
+
+CREATE PROC spFotoInsertar
+    @FotoURL VARCHAR(MAX),
+    @EmpleadoID INT,
+    @FotoID INT OUTPUT
+AS
+BEGIN
+    INSERT INTO Foto (FotoURL, EmpleadoID)
+    VALUES (@FotoURL, @EmpleadoID);
+
+    SET @FotoID = SCOPE_IDENTITY();
+END;
+GO
+
+-- =========================================
+-- 7. PROCEDIMIENTOS DE EMPLEADO
+-- =========================================
+
+CREATE PROC spEmpleadoListar
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+        E.EmpleadoID,
+        E.Nombres,
+        E.Apellidos,
+        E.DNI,
+        E.FechaNac,
+        E.Sueldo,
+        E.Correo,
+        E.RolID,
+        R.Nombre AS RolNombre,
+        ISNULL(F.FotoURL, '') AS FotoURL
+    FROM Empleado E
+    INNER JOIN Rol R ON R.RolID = E.RolID
+    LEFT JOIN Foto F ON F.EmpleadoID = E.EmpleadoID
+END;
+GO
+
+CREATE PROC spEmpleadoInsertar
+ @Nombres VARCHAR(MAX),
+ @Apellidos VARCHAR(MAX),
+ @DNI VARCHAR(8),
+ @FechaNac DATETIME,
+ @Sueldo DECIMAL(8,2),
+ @Correo VARCHAR(100),
+ @RolID INT,
+ @EmpleadoID INT OUTPUT
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	INSERT INTO Empleado
+	VALUES(@Nombres, @Apellidos, @DNI, @FechaNac, @Sueldo, @Correo, @RolID);
+
+	SET @EmpleadoID = SCOPE_IDENTITY();
+END;
+GO
+
+CREATE PROC spEmpleadoActualizar
+	@EmpleadoID INT,
+	@Nombres VARCHAR(MAX),
+	@Apellidos VARCHAR(MAX),
+	@DNI VARCHAR(8),
+	@FechaNac DATETIME,
+	@Sueldo DECIMAL(8,2),
+	@Correo VARCHAR(100),
+	@RolID INT,
+	@Respuesta BIT OUTPUT
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	IF EXISTS (SELECT 1 FROM Empleado WHERE EmpleadoID=@EmpleadoID)
+	BEGIN
+		UPDATE Empleado SET
+			Nombres=@Nombres,
+			Apellidos=@Apellidos,
+			DNI=@DNI,
+			FechaNac=@FechaNac,
+			Sueldo=@Sueldo,
+			Correo=@Correo,
+			RolID=@RolID
+		WHERE EmpleadoID=@EmpleadoID;
+
+		SET @Respuesta = 1;
+	END
+	ELSE
+	BEGIN
+		SET @Respuesta = 0;
+	END
+END;
+GO
+
+CREATE PROC spEmpleadoEliminar
+    @EmpleadoID INT
+AS
+BEGIN
+    DELETE FROM Foto WHERE EmpleadoID = @EmpleadoID;
+    DELETE FROM Empleado WHERE EmpleadoID = @EmpleadoID;
+END;
+GO
+
+CREATE PROC spEmpleadoObtenerPorID
+    @EmpleadoID INT
+AS
+BEGIN
+    SELECT 
+        E.EmpleadoID,
+        E.Nombres,
+        E.Apellidos,
+        E.DNI,
+        E.FechaNac,
+        E.Sueldo,
+        E.Correo,
+        E.RolID,
+        R.Nombre AS RolNombre,
+        ISNULL(F.FotoURL, '') AS FotoURL
+    FROM Empleado E
+    INNER JOIN Rol R ON R.RolID = E.RolID
+    LEFT JOIN Foto F ON F.EmpleadoID = E.EmpleadoID
+    WHERE E.EmpleadoID = @EmpleadoID
+END;
+GO
+
+-- =========================================
+-- 8. CONSULTA FINAL
+-- =========================================
+
+SELECT * FROM Foto;
+GO

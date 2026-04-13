@@ -1,0 +1,84 @@
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\appsettings.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.staticwebassets.runtime.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.exe
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.deps.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.runtimeconfig.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.csproj.AssemblyReference.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.AssemblyInfoInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.AssemblyInfo.cs
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.csproj.CoreCompileInputs.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.Empresa.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.build.Empresa.PL.WebApp.props
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.Empresa.PL.WebApp.props
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.Empresa.PL.WebApp.props
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\scopedcss\bundle\Empresa.PL.WebApp.styles.css
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\refint\Empresa.PL.WebApp.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.genruntimeconfig.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\ref\Empresa.PL.WebApp.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.RazorAssemblyInfo.cache
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.RazorAssemblyInfo.cs
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BE.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.DL.DALC.dll
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BE.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.DL.DALC.pdb
+C:\Users\SUITE\source\repos\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.csproj.CopyComplete
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\appsettings.Development.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\appsettings.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.staticwebassets.runtime.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.exe
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.deps.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.runtimeconfig.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.PL.WebApp.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\System.Data.SqlClient.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BE.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.DL.DALC.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.BL.BE.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\bin\Debug\net7.0\Empresa.DL.DALC.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.csproj.AssemblyReference.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.AssemblyInfoInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.AssemblyInfo.cs
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.csproj.CoreCompileInputs.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.RazorAssemblyInfo.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.RazorAssemblyInfo.cs
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets.build.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets.development.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.Empresa.PL.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.build.Empresa.PL.WebApp.props
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.Empresa.PL.WebApp.props
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.Empresa.PL.WebApp.props
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\staticwebassets.pack.json
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\scopedcss\bundle\Empresa.PL.WebApp.styles.css
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa..388DBD06.Up2Date
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\refint\Empresa.PL.WebApp.dll
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.pdb
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\Empresa.PL.WebApp.genruntimeconfig.cache
+E:\Cibertec\Ciclo 06\Desarrollo de Servicios Web I\Proyectos de clase\EmpresaV4\Empresa\Empresa.PL.WebApp\obj\Debug\net7.0\ref\Empresa.PL.WebApp.dll
